@@ -8,7 +8,8 @@ description = "Press the power button three times to start xovi again on a reMar
 repository = "https://github.com/MaymiPR/xovi-tripletap-rs"
 publish = false
 
-[dependencies]
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
 
 [profile.release]
 opt-level = "s"
